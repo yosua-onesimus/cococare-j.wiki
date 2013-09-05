@@ -1,6 +1,9 @@
 ### What is cococare-j?
+
 * an easy to use framework for programming with Java
+
 ### Why cococare-j?
+
 * has MVC-based rapid development framework
 * has auto mapping entity to database table
 * has own Annotation for mapping entity to screen,
