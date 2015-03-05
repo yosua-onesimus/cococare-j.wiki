@@ -1,6 +1,6 @@
 ### What is cococare-j?
 
-* an easy to use framework for programming with Java
+* an easy to use framework for desktop programming with Java using Swing
 
 ### Why cococare-j?
 
@@ -10,4 +10,4 @@
 * has CCTable and CCEditor to implement the mapping
 * has simple function for common purpose
 * has customizable function for specific purpose
-* easy to learn, easy to implement in Java
+* easy to learn, easy to implement in Java using Swing
